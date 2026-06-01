@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.ProyectoFinalElio"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/unam_azul</item>
+        <item name="colorSecondary">@color/unam_oro</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+    </style>
+
+    <style name="Theme.ProyectoFinalElio" parent="Base.Theme.ProyectoFinalElio"/>
+</resources>
